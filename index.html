@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premier Schools Exhibition – Discover Gurugram's Top 30+ Schools</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Open+Sans:wght@400;500;600;700&family=Archivo:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+  <!-- Skip to content for accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+ 
+  <!--  NAVBAR  -->
+  <!-- White navbar -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="navbar__container">
+      <a href="/" class="navbar__logo" aria-label="Premier Schools Exhibition – Home">
+        <img src="/images/brand_logo.png" alt="Premier Schools Exhibition – 22nd Edition">
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#register" class="btn btn--outline">
+          <span class="btn__icon" aria-hidden="true">↗</span>
+          <span class="btn__label">Register Now</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Sticky dark navbar -->
+  <div class="navbar-sticky" id="navbarSticky" role="banner" aria-label="Site navigation">
+    <div class="navbar__container">
+      <a href="/" class="navbar__logo">
+        <img src="/images/brand_logo.png" alt="Premier Schools Exhibition">
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#register" class="btn btn--outline btn--light">
+          <span class="btn__icon" aria-hidden="true">↗</span>
+          <span class="btn__label">Register Now</span>
+        </a>
+      </nav>
+    </div>
+  </div>
+ 
+  <!--  MAIN CONTENT  -->
+  <main id="main-content">
+ 
+    <!--  HERO SECTION  -->
+    <section class="hero" aria-label="Discover Gurugram's Top Schools">
+      <div class="hero__container">
+ 
+        <!-- LEFT: text + event pill -->
+        <div class="hero__content">
+          <h1 class="hero__heading">
+            Discover Gurugram's<br>
+            <span class="hero__heading-highlight">Top 30+ Schools</span>
+          </h1>
+          <p class="hero__subheading">All IN ONE PLACE</p>
+ 
+          <div class="hero__pill" role="contentinfo" aria-label="Event venue and date">
+            <div class="hero__pill-venue">
+              <span class="hero__pill-venue-name">Apparel House,</span>
+              <span class="hero__pill-venue-sub">Sec 44, Gurugram</span>
+            </div>
+            <div class="hero__pill-divider" aria-hidden="true"></div>
+            <div class="hero__pill-date">
+              <span class="hero__pill-date-main">2-3 August 2025</span>
+              <span class="hero__pill-date-sub">Sat-Sun | 10AM - 6PM</span>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- CENTER: 3 vertical scrolling columns -->
+        <div class="hero__columns" aria-hidden="true">
+
+          <div class="hero__col">
+            <div class="hero__col-track hero__col-track--1" id="colTrack1">
+              <img src="/images/girl_reading.png" alt="" class="hero__col-img ">
+              <img src="/images/girl_smiling.png" alt="" class="hero__col-img ">
+              <img src="/images/three_girls_going_school.jpg" alt="" class="hero__col-img ">
+              <img src="/images/cute_girl.png" alt="" class="hero__col-img ">
+              <img src="/images/girl_reading.png" alt="" class="hero__col-img ">
+              <img src="/images/girl_smiling.png" alt="" class="hero__col-img ">
+              <img src="/images/three_girls_going_school.jpg" alt="" class="hero__col-img ">
+              <img src="/images/cute_girl.png" alt="" class="hero__col-img">
+            </div>
+          </div>
+
+          <div class="hero__col">
+            <div class="hero__col-track hero__col-track--2" id="colTrack2">
+              <img src="/images/girl_smiling.png" alt="" class="hero__col-img ">
+              <img src="/images/cute_girl.png" alt="" class="hero__col-img ">
+              <img src="/images/girl_playing_hocky.jpg" alt="" class="hero__col-img ">
+              <img src="/images/girl_reading.png" alt="" class="hero__col-img ">
+              <img src="/images/girl_smiling.png" alt="" class="hero__col-img ">
+              <img src="/images/cute_girl.png" alt="" class="hero__col-img ">
+              <img src="/images/girl_playing_hocky.jpg" alt="" class="hero__col-img ">
+              <img src="/images/girl_reading.png" alt="" class="hero__col-img ">
+            </div>
+          </div>
+
+          <div class="hero__col">
+            <div class="hero__col-track hero__col-track--3" id="colTrack3">
+              <img src="/images/three_girls_going_school.jpg" alt="" class="hero__col-img">
+              <img src="/images/girl_playing_hocky.jpg" alt="" class="hero__col-img ">
+              <img src="/images/boy_purple_shirt_with_word-it 1.png" alt="" class="hero__col-img">
+              <img src="/images/girl_smiling.png" alt="" class="hero__col-img ">
+              <img src="/images/three_girls_going_school.jpg" alt="" class="hero__col-img">
+              <img src="/images/girl_playing_hocky.jpg" alt="" class="hero__col-img">
+              <img src="/images/boy_purple_shirt_with_word-it 1.png" alt="" class="hero__col-img">
+              <img src="/images/girl_smiling.png" alt="" class="hero__col-img ">
+            </div>
+          </div>
+
+        </div>
+        
+        <!-- RIGHT: enquiry form -->
+        <aside class="hero__form-wrap" aria-label="Enquiry form">
+          <form class="enquire-form" id="enquireForm" novalidate>
+            <h2 class="enquire-form__title">Enquire Now</h2>
+            <div class="enquire-form__field">
+              <label class="enquire-form__label sr-only" for="parentName">Parent's Name</label>
+              <input class="enquire-form__input" type="text" id="parentName" name="parentName" placeholder="Parent's Name" autocomplete="name" required aria-required="true">
+            </div>
+            <div class="enquire-form__field">
+              <label class="enquire-form__label sr-only" for="phone">Phone Number</label>
+              <input class="enquire-form__input" type="tel" id="phone" name="phone" placeholder="Phone number" autocomplete="tel" required aria-required="true">
+            </div>
+            <div class="enquire-form__field">
+              <label class="enquire-form__label sr-only" for="grade">Grade Looking For</label>
+              <textarea class="enquire-form__input enquire-form__textarea" id="grade" name="grade" placeholder="Which grade are you looking for?" rows="3"></textarea>
+            </div>
+            <button class="btn btn--outline btn--light enquire-form__submit" type="submit">
+              <span class="btn__icon" aria-hidden="true">↗</span>
+              <span class="btn__label">Submit</span>
+            </button>
+          </form>
+        </aside>
+ 
+      </div>
+    </section>
+    <!--  STATS SECTION  -->
+    <section class="stats" aria-label="Exhibition statistics">
+      <div class="stats__container">
+
+        <div class="stats__item">
+          <img src="/images/laurel.svg" alt="" aria-hidden="true" class="stats__laurel">
+          <div class="stats__text">
+            <p class="stats__label">Trusted by</p>
+            <p class="stats__number"><span class="stats__highlight">1 Million+</span></p>
+            <p class="stats__label">Parents</p>
+          </div>
+        </div>
+
+        <div class="stats__item">
+          <img src="/images/laurel.svg" alt="" aria-hidden="true" class="stats__laurel">
+          <div class="stats__text">
+            <p class="stats__number"><span class="stats__highlight">22+</span></p>
+            <p class="stats__label">Years</p>
+            <p class="stats__label">of Legacy</p>
+          </div>
+        </div>
+
+        <div class="stats__item">
+          <img src="/images/laurel.svg" alt="" aria-hidden="true" class="stats__laurel">
+          <div class="stats__text">
+            <p class="stats__number"><span class="stats__highlight">500+</span></p>
+            <p class="stats__label">Participating</p>
+            <p class="stats__label">Schools</p>
+          </div>
+        </div>
+
+        <div class="stats__item">
+          <img src="/images/laurel.svg" alt="" aria-hidden="true" class="stats__laurel">
+          <div class="stats__text">
+            <p class="stats__number"><span class="stats__highlight">17 Cities</span></p>
+            <p class="stats__label">Across the</p>
+            <p class="stats__label">Globe</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <!--  PARTICIPATING SCHOOLS  -->
+    <section class="schools" aria-label="Participating Schools">
+      <div class="schools__header">
+        <h2 class="schools__title">Participating Schools</h2>
+      </div>
+
+      <!-- ROW 1: left to right -->
+      <div class="schools__track-wrap" aria-hidden="true">
+        <div class="schools__track schools__track--ltr">
+          <div class="schools__logo-item"><img src="/images/logo-harrow.png" alt="Harrow School"></div>
+          <div class="schools__logo-item"><img src="/images/logo-shrewsbury.png" alt="Shrewsbury International School"></div>
+          <div class="schools__logo-item"><img src="/images/logo-kings-college.png" alt="Kings College India"></div>
+          <div class="schools__logo-item"><img src="/images/logo-woodstock.png" alt="Woodstock School"></div>
+          <div class="schools__logo-item"><img src="/images/logo-aga-khan.png" alt="Aga Khan Academy"></div>
+          <div class="schools__logo-item"><img src="/images/logo-stthomas.png" alt="St Thomas School"></div>
+          <!-- duplicate for seamless loop -->
+          <div class="schools__logo-item"><img src="/images/logo-harrow.png" alt=""></div>
+          <div class="schools__logo-item"><img src="/images/logo-shrewsbury.png" alt=""></div>
+          <div class="schools__logo-item"><img src="/images/logo-kings-college.png" alt=""></div>
+          <div class="schools__logo-item"><img src="/images/logo-woodstock.png" alt=""></div>
+          <div class="schools__logo-item"><img src="/images/logo-aga-khan.png" alt=""></div>
+          <div class="schools__logo-item"><img src="/images/logo-stthomas.png" alt=""></div>
+        </div>
+      </div>
+
+      <!-- ROW 2: right to left -->
+      <div class="schools__track-wrap" aria-hidden="true">
+        <div class="schools__track schools__track--rtl">
+          <div class="schools__logo-item"><img src="/images/logo-harrow.png" alt=""></div>
+          <div class="schools__logo-item"><img src="/images/logo-shrewsbury.png" alt=""></div>
+          <div class="schools__logo-item"><img src="/images/logo-kings-college.png" alt=""></div>
+          <div class="schools__logo-item"><img src="/images/logo-woodstock.png" alt=""></div>
+          <div class="schools__logo-item"><img src="/images/logo-aga-khan.png" alt=""></div>
+          <div class="schools__logo-item"><img src="/images/logo-stthomas.png" alt=""></div>
+          <!-- duplicate -->
+          <div class="schools__logo-item"><img src="/images/logo-harrow.png" alt=""></div>
+          <div class="schools__logo-item"><img src="/images/logo-shrewsbury.png" alt=""></div>
+          <div class="schools__logo-item"><img src="/images/logo-kings-college.png" alt=""></div>
+          <div class="schools__logo-item"><img src="/images/logo-woodstock.png" alt=""></div>
+          <div class="schools__logo-item"><img src="/images/logo-aga-khan.png" alt=""></div>
+          <div class="schools__logo-item"><img src="/images/logo-stthomas.png" alt=""></div>
+        </div>
+      </div>
+
+    </section>
+    <!--  CHOOSE SCHOOL  -->
+    <section class="choose" aria-label="Choose the School That Fits You Best">
+      <div class="choose__container">
+        <h2 class="choose__title">Choose the School That Fits You Best</h2>
+
+        <div class="choose__slider" id="chooseSlider" role="region" aria-label="School categories" aria-roledescription="carousel">
+          <div class="choose__track" id="chooseTrack">
+
+            <article class="choose__card" role="group" aria-roledescription="slide">
+              <img src="/images/choose_school_01.jpg" alt="Pre-Schools and Early Learning Centres" class="choose__card-img">
+              <div class="choose__card-content">
+                <h3 class="choose__card-title">Pre-Schools & Early Learning Centres</h3>
+                <p class="choose__card-desc">Nurturing foundational skills for toddlers and pre-primary children.</p>
+              </div>
+            </article>
+
+            <article class="choose__card" role="group" aria-roledescription="slide">
+              <img src="/images/choose_school_02.jpg" alt="K-12 CBSE Day Schools" class="choose__card-img">
+              <div class="choose__card-content">
+                <h3 class="choose__card-title">K–12 CBSE Day Schools</h3>
+                <p class="choose__card-desc">Reputed schools offering complete schooling from Kindergarten to Grade 12.</p>
+              </div>
+            </article>
+
+            <article class="choose__card" role="group" aria-roledescription="slide">
+              <img src="/images/choose_school_03.jpg" alt="Heritage to New-Age Schools" class="choose__card-img">
+              <div class="choose__card-content">
+                <h3 class="choose__card-title">Heritage to New-Age Schools</h3>
+                <p class="choose__card-desc">Time-tested schools to innovative pedagogy, tech enabled, future-ready schools.</p>
+              </div>
+            </article>
+
+            <article class="choose__card" role="group" aria-roledescription="slide">
+              <img src="/images/choose_school_04.jpg" alt="International Curriculum Schools" class="choose__card-img">
+              <div class="choose__card-content">
+                <h3 class="choose__card-title">International Curriculum Schools</h3>
+                <p class="choose__card-desc">Offering IB, Cambridge, Finnish and other global curricula with a global learning environment.</p>
+              </div>
+            </article>
+
+          </div><!-- /.choose__track -->
+
+          <!-- Mobile pagination dots -->
+          <div class="choose__dots" id="chooseDots" role="tablist" aria-label="Card navigation">
+            <button class="choose__dot choose__dot--active" role="tab" aria-selected="true" aria-label="Card 1" data-index="0"></button>
+            <button class="choose__dot" role="tab" aria-selected="false" aria-label="Card 2" data-index="1"></button>
+            <button class="choose__dot" role="tab" aria-selected="false" aria-label="Card 3" data-index="2"></button>
+            <button class="choose__dot" role="tab" aria-selected="false" aria-label="Card 4" data-index="3"></button>
+          </div>
+
+        </div><!-- /.choose__slider -->
+      </div>
+    </section>
+    <!--  PRE-SCHEDULE SECTION  -->
+    <section class="preschedule" aria-label="Pre-schedule Your School Appointments">
+      <div class="preschedule__container">
+
+        <!-- LEFT: text content -->
+        <div class="preschedule__content">
+          <p class="preschedule__tagline">Exciting Opportunities for Parents!</p>
+          <h2 class="preschedule__heading">Pre-schedule Your<br>School Appointments</h2>
+          <p class="preschedule__sub">To Avoid Rush</p>
+          <a href="#register" class="btn btn--dark">
+            <span class="btn__icon" aria-hidden="true">↗</span>
+            <span class="btn__label">Pre-Schedule Now</span>
+          </a>
+        </div>
+
+        <!-- RIGHT: image -->
+        <div class="preschedule__image-wrap">
+          <img src="./images/appointment_schedule.png" alt="Parents meeting school representatives at Premier Schools Exhibition" class="preschedule__image">
+        </div>
+
+      </div>
+    </section>
+    <!--  EXHIBITION SECTION  -->
+    <section class="exhibition" aria-label="What Makes This Exhibition a Must-Visit">
+      <div class="exhibition__container">
+
+        <h2 class="exhibition__title">What Makes This Exhibition a Must-Visit</h2>
+
+        <div class="exhibition__slider" id="exhibitionSlider" role="region" aria-label="Exhibition highlights" aria-roledescription="carousel">
+
+          <div class="exhibition__track" id="exhibitionTrack">
+
+            <article class="exhibition__card" role="group" aria-roledescription="slide">
+              <div class="exhibition__card-icon">
+                <img src="/images/man_logo.svg" alt="" aria-hidden="true">
+              </div>
+              <h3 class="exhibition__card-title">Interact Directly with School Heads</h3>
+              <p class="exhibition__card-desc">Get answers straight from the experts</p>
+            </article>
+
+            <article class="exhibition__card" role="group" aria-roledescription="slide">
+              <div class="exhibition__card-icon">
+                <img src="/images/page_logo.svg" alt="" aria-hidden="true">
+              </div>
+              <h3 class="exhibition__card-title">Compare Curriculum & Pedagogy</h3>
+              <p class="exhibition__card-desc">Understand the differences between CBSE, ICSE, IB, Cambridge, Finnish & more</p>
+            </article>
+
+            <article class="exhibition__card" role="group" aria-roledescription="slide">
+              <div class="exhibition__card-icon">
+                <img src="/images/percentage_logo.svg" alt="" aria-hidden="true">
+              </div>
+              <h3 class="exhibition__card-title">Get Exclusive Fee Structures & Offers</h3>
+              <p class="exhibition__card-desc">Access transparent information and avail offers</p>
+            </article>
+
+            <article class="exhibition__card" role="group" aria-roledescription="slide">
+              <div class="exhibition__card-icon">
+                <img src="/images/man_showing_logo.svg" alt="" aria-hidden="true">
+              </div>
+              <h3 class="exhibition__card-title">Explore Schools Offerings</h3>
+              <p class="exhibition__card-desc">Preview infrastructure, co-curricular, teaching methodology and culture</p>
+            </article>
+            <article class="exhibition__card" role="group" aria-roledescription="slide">
+              <div class="exhibition__card-icon">
+                <img src="/images/man_logo.svg" alt="" aria-hidden="true">
+              </div>
+              <h3 class="exhibition__card-title">Interact Directly with School Heads</h3>
+              <p class="exhibition__card-desc">Get answers straight from the experts</p>
+            </article>
+
+            <article class="exhibition__card" role="group" aria-roledescription="slide">
+              <div class="exhibition__card-icon">
+                <img src="/images/page_logo.svg" alt="" aria-hidden="true">
+              </div>
+              <h3 class="exhibition__card-title">Compare Curriculum & Pedagogy</h3>
+              <p class="exhibition__card-desc">Understand the differences between CBSE, ICSE, IB, Cambridge, Finnish & more</p>
+            </article>
+          </div><!-- /.exhibition__track -->
+
+          <!-- Prev / Next buttons -->
+          <div class="exhibition__controls" role="group" aria-label="Slider controls">
+            <button class="exhibition__btn" id="exhibitionPrev" aria-label="Previous slide">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button class="exhibition__btn" id="exhibitionNext" aria-label="Next slide">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+
+        </div><!-- /.exhibition__slider -->
+      </div>
+
+      <!-- Wave curve at bottom -->
+     <div class="exhibition__wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,0 Q720,120 1440,0 L1440,120 L0,120 Z" fill="#ffffff"/>
+      </svg>
+    </div>
+
+    </section>
+
+  </main>
+      <!--  FOOTER  -->
+    <footer class="footer" role="contentinfo">
+      <div class="footer__container">
+
+        <!-- Logo -->
+        <div class="footer__logo">
+          <img src="/images/brand_logo.png" alt="Premier Schools Exhibition – 22nd Edition" width="100" height="78">
+        </div>
+
+        <!-- Corporate Office -->
+        <div class="footer__col">
+          <div class="footer__col-header">
+            <img src="/images/location_icon.svg" alt="" aria-hidden="true" class="footer__icon">
+            <h3 class="footer__col-title">Corporate Office:</h3>
+          </div>
+          <p class="footer__col-text">
+            Suite B-5, Ballygunge Park Tower,<br>
+            67B Ballygunge Circular Road,<br>
+            Kolkata - 700019
+          </p>
+        </div>
+
+        <!-- Ahmedabad Office -->
+        <div class="footer__col">
+          <div class="footer__col-header">
+            <img src="/images/location_icon.svg" alt="" aria-hidden="true" class="footer__icon">
+            <h3 class="footer__col-title">Ahmedabad Office:</h3>
+          </div>
+          <p class="footer__col-text">
+            12/AA, Swastik Chambers, Near CU<br>
+            Shah College, Ashram Road,<br>
+            Ahmedabad - 380009
+          </p>
+        </div>
+
+        <!-- Call us -->
+        <div class="footer__col">
+          <div class="footer__col-header">
+            <img src="/images/phone_icons.svg" alt="" aria-hidden="true" class="footer__icon">
+            <h3 class="footer__col-title">Call us on</h3>
+          </div>
+          <p class="footer__col-text">9674805912</p>
+          <p class="footer__col-text">9674585012</p>
+        </div>
+
+        <!-- Follow us -->
+        <div class="footer__col">
+          <h3 class="footer__col-title footer__col-title--solo">Follow us on</h3>
+          <div class="footer__socials">
+            <a href="#" class="footer__social-btn" aria-label="Follow us on Instagram">
+              <img src="/images/instagram_icon.svg" alt="" aria-hidden="true">
+            </a>
+            <a href="#" class="footer__social-btn" aria-label="Follow us on Facebook">
+              <img src="/images/facebook_icon.svg" alt="" aria-hidden="true">
+            </a>
+            <a href="#" class="footer__social-btn" aria-label="Follow us on YouTube">
+              <img src="/images/youtube_icon.svg" alt="" aria-hidden="true">
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Copyright bar -->
+      <div class="footer__copyright">
+        <p>Copyright © 2025 | All rights reserved. Premier Schools Exhibition</p>
+      </div>
+
+    </footer>
+   
+  <script src="./script.js"></script>
+</body>
+</html>
